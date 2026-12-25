@@ -38,7 +38,7 @@
     "cross-posting"
   ],
   "displayName": "Welder: TikTok, Instagram & YouTube Autoposting",
-  "icon": "./assets/logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "privacyPolicyUrl": "https://weldergtm.com/privacy",
   "supportUrl": "https://weldergtm.com/support",
   "documentationUrl": "https://weldergtm.com/docs",
